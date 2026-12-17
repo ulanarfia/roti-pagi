@@ -1,0 +1,23 @@
+/* Warna & font Roti Pagi (menimpa oranye bawaan template) */
+:root{--roti:#8A4B24;--roti-tua:#5E3018;--gandum:#E8B04B;--krem:#FBF3E4;
+--bs-primary:#8A4B24;--bs-primary-rgb:138,75,36;--bs-body-font-family:'Nunito',sans-serif;--bs-link-color:#8A4B24}
+body{font-family:'Nunito',sans-serif}
+h1,h2,h3,h4,.navbar-brand,#mainNav .navbar-brand{font-family:'Fraunces',serif!important}
+.btn,#mainNav .nav-link,.form-control,.form-select{font-family:'Nunito',sans-serif!important}
+.btn-primary{background:var(--roti);border-color:var(--roti)}
+.btn-primary:hover,.btn-primary:focus,.btn-primary:active,.btn-primary:disabled{background:var(--roti-tua)!important;border-color:var(--roti-tua)!important}
+hr.divider{background-color:var(--gandum);opacity:1}
+header.masthead{background:linear-gradient(rgba(50,25,10,.55),rgba(50,25,10,.65)),url("../assets/img/bg-roti.jpg") center/cover}
+#mainNav{background:#fff}
+@media(min-width:992px){
+ #mainNav:not(.navbar-shrink){background:transparent}
+ #mainNav:not(.navbar-shrink) .navbar-brand,#mainNav:not(.navbar-shrink) .nav-link{color:#fff}
+}
+#mainNav .navbar-brand:hover,#mainNav .nav-link:hover,#mainNav .nav-link.active{color:var(--gandum)!important}
+.dropdown-item.active,.dropdown-item:active{background:var(--roti)}
+.form-control:focus,.form-select:focus{border-color:var(--roti);box-shadow:0 0 0 .25rem rgba(138,75,36,.25)}
+section,#portfolio{scroll-margin-top:70px}
+.bg-krem{background:var(--krem)}
+#portfolio .portfolio-box .portfolio-box-caption {
+  display: none !important;
+}
