@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roti Pagi | Toko Roti Yogyakarta</title>
+  <link rel="icon" href="assets/img/logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+<body id="page-top">
+<nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" id="mainNav">
+  <div class="container px-4 px-lg-5">
+    <a class="navbar-brand" href="#page-top"><img src="assets/img/logo.png" alt="" width="60" height="60" class="rounded-circle me-2">Roti Pagi</a>
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ms-auto my-2 my-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#page-top">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Layanan</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#kue-custom">Pemesanan Kue Custom</a></li>
+            <li><a class="dropdown-item" href="#pesan-online">Pemesanan Online</a></li>
+            <li><a class="dropdown-item" href="#hampers">Paket Hampers</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Daftar Produk</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="masthead">
+  <div class="container h-100"><div class="row h-100 align-items-center justify-content-center text-center"><div class="col-lg-9">
+    <h1 class="text-white">Selamat Datang di Roti Pagi</h1><hr class="divider">
+    <p class="text-white mb-5">Roti dan kue segar dari Yogyakarta.</p>
+    <a class="btn btn-primary btn-xl" href="#portfolio">Lihat Produk</a>
+  </div></div></div>
+</header>
+<section class="page-section" id="tentang">
+  <div class="container text-center">
+    <h2>Tentang Kami</h2><hr class="divider">
+    <div class="row g-4 mb-4">
+      <div class="col-md-4"><i class="bi bi-shop fs-1 text-primary"></i><h3 class="h5">Beli di Tempat</h3><p>Pilih langsung roti favoritmu di toko.</p></div>
+      <div class="col-md-4"><i class="bi bi-bicycle fs-1 text-primary"></i><h3 class="h5">Pesan Antar</h3><p>Pesan dari rumah, kami antar.</p></div>
+      <div class="col-md-4"><i class="bi bi-clock fs-1 text-primary"></i><h3 class="h5">Jam Buka</h3><p>Senin–Sabtu 06.00–20.00<br>Minggu 07.00–17.00</p></div>
+    </div>
+    <iframe class="w-100 rounded border-0" height="320" loading="lazy" title="Lokasi Roti Pagi" src="https://www.google.com/maps?q=Jalan+Kaliurang+KM+5+Yogyakarta&output=embed"></iframe>
+  </div>
+</section>
+<section class="page-section bg-krem" id="kue-custom">
+  <div class="container"><div class="row justify-content-center"><div class="col-lg-7">
+    <h2 class="text-center">Pemesanan Kue Custom</h2><hr class="divider"><p class="text-center mb-4">Ulang tahun, pernikahan, atau snack box.</p>
+    <form class="form-pesan card border-0 p-4 text-dark" data-sheet="Kue Custom">
+<div class="mb-3"><label class="form-label" for="k-nama">Nama Lengkap</label><input class="form-control" id="k-nama" name="Nama Lengkap" type="text"  required></div>
+<div class="mb-3"><label class="form-label" for="k-jenis">Jenis Kue</label><select class="form-select" id="k-jenis" name="Jenis Kue" required><option value="">Pilih...</option><option>Kue Ulang Tahun</option><option>Kue Pernikahan</option><option>Snack Box</option></select></div>
+<div class="mb-3"><label class="form-label" for="k-tgl">Tanggal Pengambilan</label><input class="form-control" id="k-tgl" name="Tanggal Pengambilan" type="date"  required></div>
+<div class="mb-3"><label class="form-label" for="k-jml">Jumlah Pesanan</label><input class="form-control" id="k-jml" name="Jumlah Pesanan" type="number" min="1" required></div>
+<div class="mb-3"><label class="form-label" for="k-wa">Nomor WhatsApp</label><input class="form-control" id="k-wa" name="Nomor WhatsApp" type="tel" pattern="(08|628)[0-9]{7,12}" placeholder="08xxxxxxxxxx" title="Contoh: 081234567890" required></div>
+      <button class="btn btn-primary btn-xl" type="submit">Kirim pesanan</button>
+      <p class="status mt-3 mb-0 text-center" role="status"></p>
+    </form>
+  </div></div></div>
+</section>
+
+<section class="page-section " id="pesan-online">
+  <div class="container"><div class="row justify-content-center"><div class="col-lg-7">
+    <h2 class="text-center">Pemesanan Online</h2><hr class="divider"><p class="text-center mb-4">Ambil di toko atau diantar.</p>
+    <form class="form-pesan card border-0 p-4 text-dark" data-sheet="Pesanan Online">
+<div class="mb-3"><label class="form-label" for="o-nama">Nama Lengkap</label><input class="form-control" id="o-nama" name="Nama Lengkap" type="text"  required></div>
+<div class="mb-3"><label class="form-label" for="o-produk">Pilihan Produk</label><select class="form-select" id="o-produk" name="Pilihan Produk" required><option value="">Pilih...</option><option>Roti Sobek Cokelat</option><option>Croissant Butter</option><option>Donat Gula</option><option>Roti Tawar Susu</option><option>Roti Keju</option><option>Brownies Panggang</option></select></div>
+<div class="mb-3"><label class="form-label" for="o-jml">Jumlah</label><input class="form-control" id="o-jml" name="Jumlah" type="number" min="1" required></div>
+<div class="mb-3"><label class="form-label" for="o-metode">Metode Pengambilan</label><select class="form-select" id="o-metode" name="Metode Pengambilan" required><option value="">Pilih...</option><option>Ambil di Toko</option><option>Diantar</option></select></div>
+<div class="mb-3"><label class="form-label" for="o-wa">Nomor WhatsApp</label><input class="form-control" id="o-wa" name="Nomor WhatsApp" type="tel" pattern="(08|628)[0-9]{7,12}" placeholder="08xxxxxxxxxx" title="Contoh: 081234567890" required></div>
+      <button class="btn btn-primary btn-xl" type="submit">Kirim pesanan</button>
+      <p class="status mt-3 mb-0 text-center" role="status"></p>
+    </form>
+  </div></div></div>
+</section>
+
+<section class="page-section bg-krem" id="hampers">
+  <div class="container"><h2 class="text-center">Paket Hampers</h2><hr class="divider">
+    <div class="row g-4 justify-content-center">
+<div class="col-md-5"><div class="card h-100 border-0 shadow-sm text-center p-4">
+  <h3>Hampers Hangat</h3><p class="text-muted">1 Roti Sobek Cokelat, 4 Donat Gula, 2 Roti Keju</p><p class="h4 text-primary mb-4">Rp55.000</p>
+  <a class="btn btn-primary mt-auto" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Halo%20Roti%20Pagi,%20saya%20mau%20pesan%20Hampers%20Hangat"><i class="bi bi-whatsapp"></i> Hubungi via WhatsApp</a>
+</div></div>
+<div class="col-md-5"><div class="card h-100 border-0 shadow-sm text-center p-4">
+  <h3>Hampers Istimewa</h3><p class="text-muted">1 Brownies Panggang, 4 Croissant Butter, 6 Donat Gula, kartu ucapan</p><p class="h4 text-primary mb-4">Rp140.000</p>
+  <a class="btn btn-primary mt-auto" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Halo%20Roti%20Pagi,%20saya%20mau%20pesan%20Hampers%20Istimewa"><i class="bi bi-whatsapp"></i> Hubungi via WhatsApp</a>
+</div></div>
+    </div>
+  </div>
+</section>
+<div id="portfolio">
+  <h2 class="text-center pt-5">Daftar Produk</h2><hr class="divider">
+  <div class="container-fluid p-0"><div class="row g-0">
+      <div class="col-lg-4 col-sm-6">
+        <a class="portfolio-box" href="assets/img/produk1.jpg" title="Roti Sobek Cokelat: Rp15.000">
+          <img class="img-fluid w-100" src="assets/img/produk1.jpg" alt="Roti Sobek Cokelat">
+          <div class="portfolio-box-caption p-3"><div class="project-name">Roti Sobek Cokelat</div><div>Rp15.000</div></div>
+        </a>
+        <p class="text-center py-2 mb-0 fw-bold">Roti Sobek Cokelat: Rp15.000</p>
+      </div>
+      <div class="col-lg-4 col-sm-6">
+        <a class="portfolio-box" href="assets/img/produk2.jpg" title="Croissant Butter: Rp18.000">
+          <img class="img-fluid w-100" src="assets/img/produk2.jpg" alt="Croissant Butter">
+          <div class="portfolio-box-caption p-3"><div class="project-name">Croissant Butter</div><div>Rp18.000</div></div>
+        </a>
+        <p class="text-center py-2 mb-0 fw-bold">Croissant Butter: Rp18.000</p>
+      </div>
+      <div class="col-lg-4 col-sm-6">
+        <a class="portfolio-box" href="assets/img/produk3.jpg" title="Donat Gula: Rp6.000">
+          <img class="img-fluid w-100" src="assets/img/produk3.jpg" alt="Donat Gula">
+          <div class="portfolio-box-caption p-3"><div class="project-name">Donat Gula</div><div>Rp6.000</div></div>
+        </a>
+        <p class="text-center py-2 mb-0 fw-bold">Donat Gula: Rp6.000</p>
+      </div>
+      <div class="col-lg-4 col-sm-6">
+        <a class="portfolio-box" href="assets/img/produk4.jpg" title="Roti Tawar Susu: Rp16.000">
+          <img class="img-fluid w-100" src="assets/img/produk4.jpg" alt="Roti Tawar Susu">
+          <div class="portfolio-box-caption p-3"><div class="project-name">Roti Tawar Susu</div><div>Rp16.000</div></div>
+        </a>
+        <p class="text-center py-2 mb-0 fw-bold">Roti Tawar Susu: Rp16.000</p>
+      </div>
+      <div class="col-lg-4 col-sm-6">
+        <a class="portfolio-box" href="assets/img/produk5.jpg" title="Roti Keju: Rp9.000">
+          <img class="img-fluid w-100" src="assets/img/produk5.jpg" alt="Roti Keju">
+          <div class="portfolio-box-caption p-3"><div class="project-name">Roti Keju</div><div>Rp9.000</div></div>
+        </a>
+        <p class="text-center py-2 mb-0 fw-bold">Roti Keju: Rp9.000</p>
+      </div>
+      <div class="col-lg-4 col-sm-6">
+        <a class="portfolio-box" href="assets/img/produk6.jpg" title="Brownies Panggang: Rp35.000">
+          <img class="img-fluid w-100" src="assets/img/produk6.jpg" alt="Brownies Panggang">
+          <div class="portfolio-box-caption p-3"><div class="project-name">Brownies Panggang</div><div>Rp35.000</div></div>
+        </a>
+        <p class="text-center py-2 mb-0 fw-bold">Brownies Panggang: Rp35.000</p>
+      </div>
+  </div></div>
+</div>
+<footer class="py-5 text-center">
+  <div class="container">
+    <h2 class="h4">Roti Pagi</h2>
+    <p>Jl. Kaliurang KM 5, Yogyakarta<br>WhatsApp 0812-3456-7890 · halo@rotipagi.example</p>
+    <a class="mx-2" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram fs-3"></i></a>
+    <a class="mx-2" href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp fs-3"></i></a>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
+<script src="js/scripts.js"></script>
+</body>
+</html>
